@@ -78,6 +78,8 @@ Each vertical slice delivers working, testable functionality.
 
 ### Step 4: Write Tasks
 
+> **Track every task as a beads issue.** Create one `bd` issue per task — the fields below (description, acceptance criteria, verification, dependencies) map directly onto a beads issue, and Step 5's ordering becomes its dependency graph. Beads is the system of record; do not use TodoWrite or markdown task lists. See `issue-tracking-with-beads` for the commands.
+
 Each task follows this structure:
 
 ```markdown

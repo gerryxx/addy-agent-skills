@@ -154,7 +154,9 @@ Break the plan into discrete, implementable tasks:
 
 > Follow `planning-and-task-breakdown` for the full task-sizing and dependency-ordering mechanics; it is the canonical source. The template below is a lightweight inline form; if they ever diverge, `planning-and-task-breakdown` takes precedence.
 
-**Task template:**
+> **Create each task as a beads issue.** This phase produces trackable issues, not a checklist — one `bd` issue per task, with acceptance criteria and dependency links, before any Phase 4 implementation. Beads is the system of record; do not use TodoWrite or markdown task lists. See `issue-tracking-with-beads` for the commands.
+
+**Task template (the shape of each beads issue):**
 ```markdown
 - [ ] Task: [Description]
   - Acceptance: [What must be true when done]
