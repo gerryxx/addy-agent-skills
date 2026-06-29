@@ -169,7 +169,7 @@ bd mol pour <name>           # start a structured workflow from a formula
 - Using TodoWrite, TaskCreate, or markdown checklists while beads is available
 - Closing an issue with no reason, or with unmet acceptance criteria
 - Creating issues with `high`/`medium`/`low` instead of `0`–`4` priority
-- Running `bd edit` (blocks on `$EDITOR`) instead of `bd update … --inline-flags`
+- Running `bd edit` (blocks on `$EDITOR`) instead of `bd update <id>` with inline flags
 - Ending a session without `bd dolt push` / `git push` — work stranded locally
 - Recording cross-session knowledge in scratch files instead of `bd remember`
 

@@ -99,7 +99,7 @@ No automated tests (documentation project). Verification is manual + grep-based:
   (grep check above returns only that file, or only imperative prose elsewhere).
 - **Anatomy compliance:** new skill has all six required sections.
 - **Link integrity:** every `issue-tracking-with-beads` reference resolves to the real dir.
-- **Cross-read:** the four in-scope skills each have exactly one mandatory pointer at the
+- **Cross-read:** the six in-scope skills each have exactly one mandatory pointer at the
   correct step.
 
 ## Boundaries
@@ -117,7 +117,7 @@ No automated tests (documentation project). Verification is manual + grep-based:
 ## Success Criteria
 
 - New `issue-tracking-with-beads` skill merged, anatomy-compliant, single source of truth.
-- Four in-scope skills + `using-agent-skills` + CLAUDE.md + CONTRIBUTING reference beads
+- Six in-scope skills + `using-agent-skills` + CLAUDE.md + CONTRIBUTING reference beads
   consistently; grep confirms no `bd`-syntax duplication.
 - An agent reading any in-scope skill is unambiguously directed to track work in beads.
 
