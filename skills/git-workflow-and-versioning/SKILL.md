@@ -188,6 +188,8 @@ Agent starts work
 
 This pattern means you never lose more than one increment of work. If an agent goes off the rails, `git reset --hard HEAD` takes you back to the last successful state.
 
+> **Each save point lands a tracked beads issue.** Claim the issue before a change, close it when its slice commits cleanly. At session end, the work isn't done until the beads state is synced *and* the code is pushed — follow the session-close sequence in `issue-tracking-with-beads` so the shared record matches the branch. Do not track this work in TodoWrite or markdown lists.
+
 ## Change Summaries
 
 After any modification, provide a structured summary. This makes review easier, documents scope discipline, and surfaces unintended changes:

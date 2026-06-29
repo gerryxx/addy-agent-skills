@@ -25,6 +25,7 @@ Ship with confidence. The goal is not just to deploy — it's to deploy safely, 
 - [ ] Build succeeds with no warnings
 - [ ] Lint and type checking pass
 - [ ] Code reviewed and approved
+- [ ] All beads issues for this release are closed; issue hygiene (lint, stale, orphans) is clean — run the pre-PR checks in `issue-tracking-with-beads`
 - [ ] No TODO comments that should be resolved before launch
 - [ ] No `console.log` debugging statements in production code
 - [ ] Error handling covers expected failure modes
