@@ -33,12 +33,14 @@ Build in thin vertical slices — implement one piece, test it, verify it, then 
 └──────────────────────────────────────┘
 ```
 
+> **Claim the beads issue before implementing, close it after verifying.** Each slice corresponds to a tracked `bd` issue: mark it in_progress before step 1, and close it with a reason once step 3 passes. Beads is the system of record; do not track slices in TodoWrite or markdown lists. See `issue-tracking-with-beads` for the commands.
+
 For each slice:
 
-1. **Implement** the smallest complete piece of functionality
+1. **Claim & implement** — mark the issue in_progress, then build the smallest complete piece of functionality
 2. **Test** — run the test suite (or write a test if none exists)
 3. **Verify** — confirm the slice works as expected (tests pass, build succeeds, manual check)
-4. **Commit** -- save your progress with a descriptive message (see `git-workflow-and-versioning` for atomic commit guidance)
+4. **Commit & close** -- commit with a descriptive message (see `git-workflow-and-versioning` for atomic commit guidance), then close the issue
 5. **Move to the next slice** — carry forward, don't restart
 
 ## Slicing Strategies

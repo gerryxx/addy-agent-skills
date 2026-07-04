@@ -117,6 +117,7 @@ Long conversations accumulate stale context. Manage this:
 - **Start fresh sessions** when switching between major features
 - **Summarize progress** when context is getting long: "So far we've completed X, Y, Z. Now working on W."
 - **Compact deliberately** — if the tool supports it, compact/summarize before critical work
+- **Recover task state from beads** — on a new session or after compaction, reload issue context (ready work, in-progress items, blockers) instead of re-deriving it from the conversation. Run `bd prime` to restore the beads workflow context; see `issue-tracking-with-beads`.
 
 ## Context Packing Strategies
 

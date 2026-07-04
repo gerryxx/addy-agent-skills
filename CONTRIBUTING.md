@@ -63,6 +63,10 @@ The frontmatter fields above are required. The section anatomy is a recommended 
 - Preserve the existing structure and tone
 - Test that YAML frontmatter remains valid after edits
 
+## Tracking Your Work
+
+This repo tracks all contribution work as **beads (`bd`) issues** — the system of record. Create an issue before you start, claim it, and close it when done. Do **not** use TodoWrite or markdown TODO lists; they fragment task state off the shared record. See the `issue-tracking-with-beads` skill for the workflow and `bd prime` for session context.
+
 ## Testing Hooks
 
 The session-start hook (`hooks/session-start.sh`) injects the `using-agent-skills` meta-skill into every new Claude Code session. A regression test at `hooks/session-start-test.sh` validates the hook's JSON payload — both when `jq` is available and when it isn't.
